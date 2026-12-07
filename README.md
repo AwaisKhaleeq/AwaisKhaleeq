@@ -4,7 +4,7 @@
 
 ### 🚀 Data Scientist & AI Enthusiast | AI Software Engineer | Pakistan 🇵🇰
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00C9A7&center=true&vCenter=true&width=500&lines=Passionate+Data+Science+Student;Python+%7C+AI%2FML+%7C+Big+Data;Building+Intelligent+Solutions" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00C9A7&center=true&vCenter=true&width=500&lines=AI+Software+Engineer;Building+AI+Agents+%26+LLM+Apps;Python+%7C+AI%2FML+%7C+Big+Data" alt="Typing SVG" />
 
 <br/>
 
@@ -16,7 +16,10 @@
 
 ## 👨‍💻 About Me
 
+- 💼 **Data Scientist & AI Software Engineer** based in Pakistan 🇵🇰
 - 🔭 Proficient in **Python, AI, Apache tools, Data Analytics & AI Agents**
+- 🤖 Currently building **AI Agents & LLM-powered applications**
+- 📊 Turning raw data into insights with **Big Data pipelines & analytics**
 - 📫 Reach me at **ds.awaisk@gmail.com**
 
 ---
@@ -45,6 +48,13 @@
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Apache Hadoop](https://img.shields.io/badge/Apache%20Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 </div>
 
@@ -54,7 +64,7 @@
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AwaisKhaleeq&theme=tokyonight" alt="GitHub Activity Graph" width="100%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AwaisKhaleeq&theme=tokyonight" alt="GitHub Profile Details" width="100%"/>
 
 </div>
 
